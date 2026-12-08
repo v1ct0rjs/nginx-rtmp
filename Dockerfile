@@ -7,7 +7,7 @@
 # Drop-in replacement for alfg/nginx-rtmp: same paths, same variables
 # (RTMP_PORT, HTTP_PORT) and the same /etc/nginx/nginx.conf.template.
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="nginx-rtmp" \
       org.opencontainers.image.description="RTMP to HLS without transcoding: nginx + nginx-rtmp-module (official Alpine packages)" \
